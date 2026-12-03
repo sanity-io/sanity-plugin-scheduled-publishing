@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   deprecate-overlays:
+    # Disabled while this repository is archived; the npm deprecation of 1.x is already in place
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-node@v4
